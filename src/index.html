@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智慧飞哥</title>
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ctext%20y='26'%20font-size='26'%3E%26%2310074%3B%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="logo">飞</span>
+      <span class="brand-text">
+        <strong>智慧飞哥</strong>
+        <em>只在这台电脑上</em>
+      </span>
+    </div>
+    <nav id="nav" class="nav"></nav>
+    <div class="sidebar-note">
+      <span class="note-ico">🧸</span>
+      <span class="note-text">今天也要<br>开开心心呀</span>
+      <span class="note-heart">♡</span>
+    </div>
+    <div class="sidebar-foot">
+      <button class="nav-item" data-route="settings"><span class="nav-ico">⚙</span><span>设置</span></button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 id="pageTitle">首页</h1>
+      </div>
+      <div class="topbar-right">
+        <span id="netState" class="net online"><i></i><span>在线</span></span>
+        <span id="backupState" class="backup-state" title="本地备份状态"></span>
+        <span id="topDate" class="top-date"></span>
+      </div>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div id="toast-host"></div>
+<div id="modal-host"></div>
+
+<script src="js/config.local.js"></script>
+<script src="js/core.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/db.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/data/foods.js"></script>
+<script src="js/data/recipes.js"></script>
+<script src="js/data/categories.js"></script>
+<script src="js/data/sql-embed.js"></script>
+<script src="js/cloud-core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/modules/home.js"></script>
+<script src="js/modules/moments.js"></script>
+<script src="js/modules/weather.js"></script>
+<script src="js/modules/fishing.js"></script>
+<script src="js/modules/meals.js"></script>
+<script src="js/modules/weight.js"></script>
+<script src="js/modules/cycle.js"></script>
+<script src="js/modules/workout.js"></script>
+<script src="js/modules/ask.js"></script>
+<script src="js/modules/cloudview.js"></script>
+<script src="js/modules/settings.js"></script>
+<script src="js/modules/debug.js"></script>
+<script src="js/router.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
